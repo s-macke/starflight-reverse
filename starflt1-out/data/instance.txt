@@ -1700,7 +1700,7 @@ IROOT
           PHRASECONTRL
             STRING    'SOS....SOS'
     BOX
-      STARSYSTEM    species=71 flaredate=-316 x=1720 y= 688 orbitmask=0xff loggedmask=0
+      STARSYSTEM    species=71 flaredate= -60 x=1720 y= 688 orbitmask=0xff loggedmask=0
         PLANET    species=0x06 seed=0x10c3
         PLANET    species=0x07 seed=0x10b8
         PLANET    species=0x12 seed=0x10ad
@@ -1725,7 +1725,7 @@ IROOT
         PLANET    species=0x11 seed=0x108c
         PLANET    species=0x10 seed=0x1081
         PLANET    species=0x10 seed=0x1076
-      STARSYSTEM    species=75 flaredate=-324 x=1736 y= 704 orbitmask=0xaf loggedmask=0
+      STARSYSTEM    species=75 flaredate= -68 x=1736 y= 704 orbitmask=0xaf loggedmask=0
         PLANET    species=0x05 seed=0x1118
         PLANET    species=0x13 seed=0x110d
           MESSAGE    'NOTICE - TO ALL PERSONNEL - EARTH BASE ONE, AT 12N X 104W IS TEMPORARILY QUARANTINED DUE TO...'
@@ -1738,7 +1738,7 @@ IROOT
           MESSAGE    'SOME ARCANE AND INDECIPHERABLE PHLEGMAK WRITING.'
         PLANET    species=0x0f seed=0x10ec
         PLANET    species=0x0d seed=0x10e1
-      STARSYSTEM    species=71 flaredate=-316 x=1720 y= 704 orbitmask=0x34 loggedmask=0
+      STARSYSTEM    species=71 flaredate= -60 x=1720 y= 704 orbitmask=0x34 loggedmask=0
         PLANET    species=0x06 seed=0x114c
         PLANET    species=0x10 seed=0x1141
         PLANET    species=0x0e seed=0x1136
@@ -1749,16 +1749,16 @@ IROOT
           MESSAGE    'COORDINATE LISTING - ... AT 59N X 22E, BASE 2 AT 54N X 13E DOMICILE AT...'
         PLANET    species=0x11 seed=0x1175
         PLANET    species=0x0d seed=0x116a
-      STARSYSTEM    species=70 flaredate=-384 x=1856 y= 184 orbitmask=0x00 loggedmask=0
-      STARSYSTEM    species=71 flaredate=-376 x=1840 y= 208 orbitmask=0x24 loggedmask=0
+      STARSYSTEM    species=70 flaredate=-128 x=1856 y= 184 orbitmask=0x00 loggedmask=0
+      STARSYSTEM    species=71 flaredate=-120 x=1840 y= 208 orbitmask=0x24 loggedmask=0
         PLANET    species=0x11 seed=0x11c7
         PLANET    species=0x10 seed=0x11bc
-      STARSYSTEM    species=75 flaredate=-372 x=1832 y= 176 orbitmask=0x4b loggedmask=0
+      STARSYSTEM    species=75 flaredate=-116 x=1832 y= 176 orbitmask=0x4b loggedmask=0
         PLANET    species=0x06 seed=0x1206
         PLANET    species=0x09 seed=0x11fb
         PLANET    species=0x0f seed=0x11f0
         PLANET    species=0x0e seed=0x11e5
-      STARSYSTEM    species=66 flaredate=-364 x=1816 y= 192 orbitmask=0x64 loggedmask=0
+      STARSYSTEM    species=66 flaredate=-108 x=1816 y= 192 orbitmask=0x64 loggedmask=0
         PLANET    species=0x02 seed=0x123a
         PLANET    species=0x11 seed=0x122f
         PLANET    species=0x11 seed=0x1224
@@ -1812,7 +1812,7 @@ IROOT
         ENCOUNTER
         ENCOUNTER
         ENCOUNTER
-      STARSYSTEM    species=66 flaredate= 472 x= 144 y= 400 orbitmask=0xad loggedmask=0
+      STARSYSTEM    species=66 flaredate= 728 x= 144 y= 400 orbitmask=0xad loggedmask=0
         PLANET    species=0x02 seed=0x13d2
         PLANET    species=0x03 seed=0x13c7
         PLANET    species=0x08 seed=0x13bc
@@ -1820,7 +1820,7 @@ IROOT
         PLANET    species=0x1b seed=0x13a6
           ARTIFACT
         ENCOUNTER
-      STARSYSTEM    species=77 flaredate= 220 x= 648 y= 784 orbitmask=0x41 loggedmask=0
+      STARSYSTEM    species=77 flaredate= 476 x= 648 y= 784 orbitmask=0x41 loggedmask=0
         PLANET    species=0x1c seed=0x1400
           ARTIFACT
           MESSAGE    'THE ONLY THING DECIPHERABLE IN SOME ALIEN WRITINGS ARE PLANETARY COORDINATES 12N X 32E .'
@@ -1834,32 +1834,32 @@ IROOT
         ENCOUNTER
         ENCOUNTER
       STARSYSTEM    species=79 flaredate= 316 x= 968 y= 448 orbitmask=0x00 loggedmask=0
-      STARSYSTEM    species=71 flaredate= 136 x= 816 y= 640 orbitmask=0x2c loggedmask=0
+      STARSYSTEM    species=71 flaredate= 392 x= 816 y= 640 orbitmask=0x2c loggedmask=0
         PLANET    species=0x11 seed=0x1486
         PLANET    species=0x11 seed=0x147b
         PLANET    species=0x0e seed=0x1470
-      STARSYSTEM    species=77 flaredate= 152 x= 784 y= 656 orbitmask=0x6e loggedmask=0
+      STARSYSTEM    species=77 flaredate= 408 x= 784 y= 656 orbitmask=0x6e loggedmask=0
         PLANET    species=0x07 seed=0x14d0
         PLANET    species=0x0d seed=0x14c5
         PLANET    species=0x0f seed=0x14ba
         PLANET    species=0x10 seed=0x14af
         PLANET    species=0x0e seed=0x14a4
         ENCOUNTER
-      STARSYSTEM    species=65 flaredate= 152 x= 784 y= 640 orbitmask=0x55 loggedmask=0
+      STARSYSTEM    species=65 flaredate= 408 x= 784 y= 640 orbitmask=0x55 loggedmask=0
         PLANET    species=0x02 seed=0x150f
         PLANET    species=0x06 seed=0x1504
         PLANET    species=0x08 seed=0x14f9
         PLANET    species=0x0f seed=0x14ee
         ENCOUNTER
         ENCOUNTER
-      STARSYSTEM    species=70 flaredate= 152 x= 784 y= 624 orbitmask=0xc2 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 408 x= 784 y= 624 orbitmask=0xc2 loggedmask=0
         PLANET    species=0x05 seed=0x1543
         PLANET    species=0x10 seed=0x1538
         PLANET    species=0x0d seed=0x152d
-      STARSYSTEM    species=65 flaredate= 164 x= 760 y= 640 orbitmask=0x18 loggedmask=0
+      STARSYSTEM    species=65 flaredate= 420 x= 760 y= 640 orbitmask=0x18 loggedmask=0
         PLANET    species=0x11 seed=0x156c
         PLANET    species=0x11 seed=0x1561
-      STARSYSTEM    species=70 flaredate= 200 x= 688 y= 440 orbitmask=0xff loggedmask=0
+      STARSYSTEM    species=70 flaredate= 456 x= 688 y= 440 orbitmask=0xff loggedmask=0
         PLANET    species=0x01 seed=0x15d7
         PLANET    species=0x07 seed=0x15cc
         PLANET    species=0x05 seed=0x15c1
@@ -2082,7 +2082,7 @@ IROOT
         ENCOUNTER
         ENCOUNTER
         ENCOUNTER
-      STARSYSTEM    species=70 flaredate= -36 x=1160 y= 856 orbitmask=0x2f loggedmask=0
+      STARSYSTEM    species=70 flaredate= 220 x=1160 y= 856 orbitmask=0x2f loggedmask=0
         PLANET    species=0x01 seed=0x1749
         PLANET    species=0x06 seed=0x173e
         PLANET    species=0x05 seed=0x1733
@@ -2097,7 +2097,7 @@ IROOT
         ENCOUNTER
         ENCOUNTER
         ENCOUNTER
-      STARSYSTEM    species=71 flaredate= -28 x=1144 y= 920 orbitmask=0x50 loggedmask=0
+      STARSYSTEM    species=71 flaredate= 228 x=1144 y= 920 orbitmask=0x50 loggedmask=0
         PLANET    species=0x23 seed=0x1772
           ENCOUNTER
           ARTIFACT
@@ -2111,13 +2111,13 @@ IROOT
             MESSAGE'    'SIGN - RONALD PETER GAAL MEMORIAL RESEARCH STATION.'
         PLANET    species=0x0e seed=0x179b
         PLANET    species=0x0d seed=0x1790
-      STARSYSTEM    species=71 flaredate= -48 x=1184 y= 504 orbitmask=0x6c loggedmask=0
+      STARSYSTEM    species=71 flaredate= 208 x=1184 y= 504 orbitmask=0x6c loggedmask=0
         PLANET    species=0x05 seed=0x17e5
         PLANET    species=0x25 seed=0x17da
         PLANET    species=0x10 seed=0x17cf
         PLANET    species=0x10 seed=0x17c4
         ENCOUNTER
-      STARSYSTEM    species=66 flaredate= 216 x= 656 y=1184 orbitmask=0x20 loggedmask=0
+      STARSYSTEM    species=66 flaredate= 472 x= 656 y=1184 orbitmask=0x20 loggedmask=0
         PLANET    species=0x0b seed=0x1813
           ENCOUNTER
         ENCOUNTER
@@ -2147,7 +2147,7 @@ IROOT
         PLANET    species=0x10 seed=0x1831
         ENCOUNTER
         ENCOUNTER
-      STARSYSTEM    species=70 flaredate= 464 x= 160 y=1584 orbitmask=0xf4 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 720 x= 160 y=1584 orbitmask=0xf4 loggedmask=0
         PLANET    species=0x05 seed=0x1891
           ARTIFACT
         PLANET    species=0x11 seed=0x1886
@@ -2170,7 +2170,7 @@ IROOT
         ENCOUNTER
         ENCOUNTER
         ENCOUNTER
-      STARSYSTEM    species=77 flaredate= -56 x=1200 y=1184 orbitmask=0xfd loggedmask=0
+      STARSYSTEM    species=77 flaredate= 200 x=1200 y=1184 orbitmask=0xfd loggedmask=0
         PLANET    species=0x0a seed=0x191a
         PLANET    species=0x07 seed=0x190f
           ENCOUNTER
@@ -2191,11 +2191,11 @@ IROOT
         PLANET    species=0x28 seed=0x194e
         PLANET    species=0x0f seed=0x1943
         PLANET    species=0x0d seed=0x1938
-      STARSYSTEM    species=66 flaredate=-112 x=1312 y= 672 orbitmask=0x38 loggedmask=0
+      STARSYSTEM    species=66 flaredate= 144 x=1312 y= 672 orbitmask=0x38 loggedmask=0
         PLANET    species=0x11 seed=0x198d
         PLANET    species=0x11 seed=0x1982
         PLANET    species=0x11 seed=0x1977
-      STARSYSTEM    species=66 flaredate=-112 x=1312 y= 680 orbitmask=0xff loggedmask=0
+      STARSYSTEM    species=66 flaredate= 144 x=1312 y= 680 orbitmask=0xff loggedmask=0
         PLANET    species=0x02 seed=0x19f8
         PLANET    species=0x03 seed=0x19ed
         PLANET    species=0x04 seed=0x19e2
@@ -2205,9 +2205,9 @@ IROOT
         PLANET    species=0x29 seed=0x19b6
         PLANET    species=0x2a seed=0x19ab
           MESSAGE    'REPORT - PROJECT TELEPORT, 1-2-3380 - ...IN SHORT WE HAVE DEVISED A SCHEME TO TELEPORT AN OPERATIVE FROM A SPECIALLY BUILT STARBASE (WHICH WILL BE KNOWN AS CRYSTAL BASE 1) TO THE SURFACE OF THE CRYSTAL PLANET.'
-      STARSYSTEM    species=66 flaredate=-116 x=1320 y= 680 orbitmask=0x80 loggedmask=0
+      STARSYSTEM    species=66 flaredate= 140 x=1320 y= 680 orbitmask=0x80 loggedmask=0
         PLANET    species=0x0e seed=0x1a16
-      STARSYSTEM    species=79 flaredate=-116 x=1320 y= 672 orbitmask=0xe7 loggedmask=0
+      STARSYSTEM    species=79 flaredate= 140 x=1320 y= 672 orbitmask=0xe7 loggedmask=0
         PLANET    species=0x01 seed=0x1a6b
         PLANET    species=0x01 seed=0x1a60
         PLANET    species=0x04 seed=0x1a55
@@ -2223,19 +2223,19 @@ IROOT
             MESSAGE'    'PLANET IN SYSTEM 20,198. UNFORTUNATELY THIS IS DEEP IN UHLEK SPACE. THE CRYSTAL PLANET IS ONLY VULNERABLE AT THE CONTROL NEXUS.'
             MESSAGE'    'LASTLY, A BOMB OF SUFFICIENT EXPLOSIVE POWER IS REQUIRED. THE ACTUAL FORCE NECESSARY IS UNKNOWN BUT OUR BEST ESTIMATES INDICATE SOMETHING ON THE ORDER OF BEVA-TONS.'
             MESSAGE'    'EKSDKSDKSDKSDKSDKSDKSDKSDKSRTSE '
-      STARSYSTEM    species=70 flaredate=-100 x=1288 y=1080 orbitmask=0x03 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 156 x=1288 y=1080 orbitmask=0x03 loggedmask=0
         PLANET    species=0x02 seed=0x1a94
         PLANET    species=0x06 seed=0x1a89
       STARSYSTEM    species=77 flaredate=-196 x=1992 y=   0 orbitmask=0x02 loggedmask=0
         PLANET    species=0x2c seed=0x1ab2
-      STARSYSTEM    species=70 flaredate= -52 x=1192 y=1064 orbitmask=0x3f loggedmask=0
+      STARSYSTEM    species=70 flaredate= 204 x=1192 y=1064 orbitmask=0x3f loggedmask=0
         PLANET    species=0x2d seed=0x1b07
         PLANET    species=0x07 seed=0x1afc
         PLANET    species=0x11 seed=0x1af1
         PLANET    species=0x2e seed=0x1ae6
         PLANET    species=0x2f seed=0x1adb
         PLANET    species=0x0f seed=0x1ad0
-      STARSYSTEM    species=77 flaredate= -72 x=1232 y= 496 orbitmask=0x2a loggedmask=0
+      STARSYSTEM    species=77 flaredate= 184 x=1232 y= 496 orbitmask=0x2a loggedmask=0
         PLANET    species=0x05 seed=0x1b3b
         PLANET    species=0x10 seed=0x1b30
           RUIN
@@ -2268,7 +2268,7 @@ IROOT
         PLANET    species=0x10 seed=0x1c52
         PLANET    species=0x0e seed=0x1c47
       STARSYSTEM    species=71 flaredate= 260 x=1080 y= 280 orbitmask=0x00 loggedmask=0
-      STARSYSTEM    species=77 flaredate= -32 x=1152 y= 352 orbitmask=0x7d loggedmask=0
+      STARSYSTEM    species=77 flaredate= 224 x=1152 y= 352 orbitmask=0x7d loggedmask=0
         PLANET    species=0x31 seed=0x1cd0
         PLANET    species=0x11 seed=0x1cc5
         PLANET    species=0x0e seed=0x1cba
@@ -2278,17 +2278,17 @@ IROOT
         ENCOUNTER
         ENCOUNTER
         ENCOUNTER
-      STARSYSTEM    species=70 flaredate= -32 x=1152 y= 176 orbitmask=0x30 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 224 x=1152 y= 176 orbitmask=0x30 loggedmask=0
         PLANET    species=0x0b seed=0x1cf9
         PLANET    species=0x0f seed=0x1cee
         ENCOUNTER
-      STARSYSTEM    species=75 flaredate= -60 x=1208 y= 544 orbitmask=0x92 loggedmask=0
+      STARSYSTEM    species=75 flaredate= 196 x=1208 y= 544 orbitmask=0x92 loggedmask=0
         PLANET    species=0x07 seed=0x1d2d
         PLANET    species=0x10 seed=0x1d22
         PLANET    species=0x0e seed=0x1d17
-      STARSYSTEM    species=70 flaredate=-104 x=1296 y= 344 orbitmask=0x08 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 152 x=1296 y= 344 orbitmask=0x08 loggedmask=0
         PLANET    species=0x11 seed=0x1d4b
-      STARSYSTEM    species=65 flaredate=-108 x=1304 y= 368 orbitmask=0x65 loggedmask=0
+      STARSYSTEM    species=65 flaredate= 148 x=1304 y= 368 orbitmask=0x65 loggedmask=0
         PLANET    species=0x01 seed=0x1d8a
         PLANET    species=0x06 seed=0x1d7f
         PLANET    species=0x35 seed=0x1d74
@@ -2337,21 +2337,21 @@ IROOT
       STARSYSTEM    species=75 flaredate=  92 x=1416 y=  88 orbitmask=0x24 loggedmask=0
         PLANET    species=0x33 seed=0x1fbb
         PLANET    species=0x10 seed=0x1fb0
-      STARSYSTEM    species=70 flaredate=-280 x=1648 y= 144 orbitmask=0x00 loggedmask=0
-      STARSYSTEM    species=75 flaredate=-336 x=1760 y=  40 orbitmask=0x6e loggedmask=0
+      STARSYSTEM    species=70 flaredate= -24 x=1648 y= 144 orbitmask=0x00 loggedmask=0
+      STARSYSTEM    species=75 flaredate= -80 x=1760 y=  40 orbitmask=0x6e loggedmask=0
         PLANET    species=0x06 seed=0x2021
         PLANET    species=0x11 seed=0x2016
         PLANET    species=0x11 seed=0x200b
         PLANET    species=0x0e seed=0x2000
         PLANET    species=0x10 seed=0x1fec
-      STARSYSTEM    species=70 flaredate=-356 x=1800 y=  56 orbitmask=0x40 loggedmask=0
+      STARSYSTEM    species=70 flaredate=-100 x=1800 y=  56 orbitmask=0x40 loggedmask=0
         PLANET    species=0x0f seed=0x203f
-      STARSYSTEM    species=65 flaredate=-332 x=1752 y= 168 orbitmask=0x06 loggedmask=0
+      STARSYSTEM    species=65 flaredate= -76 x=1752 y= 168 orbitmask=0x06 loggedmask=0
         PLANET    species=0x02 seed=0x2068
         PLANET    species=0x06 seed=0x205d
-      STARSYSTEM    species=77 flaredate=-300 x=1688 y= 216 orbitmask=0x02 loggedmask=0
+      STARSYSTEM    species=77 flaredate= -44 x=1688 y= 216 orbitmask=0x02 loggedmask=0
         PLANET    species=0x0a seed=0x2086
-      STARSYSTEM    species=71 flaredate=-292 x=1672 y= 232 orbitmask=0x77 loggedmask=0
+      STARSYSTEM    species=71 flaredate= -36 x=1672 y= 232 orbitmask=0x77 loggedmask=0
         PLANET    species=0x05 seed=0x20db
         PLANET    species=0x05 seed=0x20d0
         PLANET    species=0x11 seed=0x20c5
@@ -2367,10 +2367,10 @@ IROOT
         PLANET    species=0x07 seed=0x2156
         PLANET    species=0x06 seed=0x214b
         PLANET    species=0x0f seed=0x2140
-      STARSYSTEM    species=70 flaredate=-376 x=1840 y= 536 orbitmask=0x04 loggedmask=0
+      STARSYSTEM    species=70 flaredate=-120 x=1840 y= 536 orbitmask=0x04 loggedmask=0
         PLANET    species=0x08 seed=0x2174
-      STARSYSTEM    species=79 flaredate=-372 x=1832 y= 512 orbitmask=0x00 loggedmask=0
-      STARSYSTEM    species=71 flaredate=-292 x=1672 y= 640 orbitmask=0x7f loggedmask=0
+      STARSYSTEM    species=79 flaredate=-116 x=1832 y= 512 orbitmask=0x00 loggedmask=0
+      STARSYSTEM    species=71 flaredate= -36 x=1672 y= 640 orbitmask=0x7f loggedmask=0
         PLANET    species=0x06 seed=0x21e7
         PLANET    species=0x11 seed=0x21dc
         PLANET    species=0x11 seed=0x21d1
@@ -2381,7 +2381,7 @@ IROOT
       STARSYSTEM    species=77 flaredate=-188 x=1976 y= 648 orbitmask=0x42 loggedmask=0
         PLANET    species=0x06 seed=0x2210
         PLANET    species=0x0e seed=0x2205
-      STARSYSTEM    species=77 flaredate=-300 x=1688 y= 744 orbitmask=0x03 loggedmask=0
+      STARSYSTEM    species=77 flaredate= -44 x=1688 y= 744 orbitmask=0x03 loggedmask=0
         PLANET    species=0x05 seed=0x2239
         PLANET    species=0x05 seed=0x222e
       STARSYSTEM    species=70 flaredate=-144 x=1888 y= 952 orbitmask=0x2d loggedmask=0
@@ -2389,56 +2389,56 @@ IROOT
         PLANET    species=0x06 seed=0x226d
         PLANET    species=0x11 seed=0x2262
         PLANET    species=0x11 seed=0x2257
-      STARSYSTEM    species=70 flaredate=-272 x=1632 y=1152 orbitmask=0x10 loggedmask=0
+      STARSYSTEM    species=70 flaredate= -16 x=1632 y=1152 orbitmask=0x10 loggedmask=0
         PLANET    species=0x08 seed=0x2296
-      STARSYSTEM    species=77 flaredate=-280 x=1648 y=1160 orbitmask=0x8c loggedmask=0
+      STARSYSTEM    species=77 flaredate= -24 x=1648 y=1160 orbitmask=0x8c loggedmask=0
         PLANET    species=0x0e seed=0x22ca
         PLANET    species=0x10 seed=0x22bf
         PLANET    species=0x0f seed=0x22b4
-      STARSYSTEM    species=71 flaredate=-296 x=1680 y=1128 orbitmask=0x27 loggedmask=0
+      STARSYSTEM    species=71 flaredate= -40 x=1680 y=1128 orbitmask=0x27 loggedmask=0
         PLANET    species=0x06 seed=0x2309
         PLANET    species=0x05 seed=0x22fe
         PLANET    species=0x07 seed=0x22f3
         PLANET    species=0x10 seed=0x22e8
-      STARSYSTEM    species=65 flaredate=-304 x=1696 y=1168 orbitmask=0xe6 loggedmask=0
+      STARSYSTEM    species=65 flaredate= -48 x=1696 y=1168 orbitmask=0xe6 loggedmask=0
         PLANET    species=0x03 seed=0x2353
         PLANET    species=0x06 seed=0x2348
         PLANET    species=0x11 seed=0x233d
         PLANET    species=0x0e seed=0x2332
         PLANET    species=0x0e seed=0x2327
-      STARSYSTEM    species=71 flaredate=-320 x=1728 y=1144 orbitmask=0x24 loggedmask=0
+      STARSYSTEM    species=71 flaredate= -64 x=1728 y=1144 orbitmask=0x24 loggedmask=0
         PLANET    species=0x11 seed=0x237c
         PLANET    species=0x0f seed=0x2371
       STARSYSTEM    species=75 flaredate=-164 x=1928 y=1256 orbitmask=0x00 loggedmask=0
-      STARSYSTEM    species=66 flaredate=-288 x=1664 y=1272 orbitmask=0xa8 loggedmask=0
+      STARSYSTEM    species=66 flaredate= -32 x=1664 y=1272 orbitmask=0xa8 loggedmask=0
         PLANET    species=0x08 seed=0x23c3
         PLANET    species=0x11 seed=0x23b8
         PLANET    species=0x11 seed=0x23ad
-      STARSYSTEM    species=71 flaredate=-360 x=1808 y=1336 orbitmask=0x46 loggedmask=0
+      STARSYSTEM    species=71 flaredate=-104 x=1808 y=1336 orbitmask=0x46 loggedmask=0
         PLANET    species=0x05 seed=0x2400
         PLANET    species=0x07 seed=0x23ec
         PLANET    species=0x0e seed=0x23e1
-      STARSYSTEM    species=77 flaredate=-332 x=1752 y=1416 orbitmask=0xfa loggedmask=0
+      STARSYSTEM    species=77 flaredate= -76 x=1752 y=1416 orbitmask=0xfa loggedmask=0
         PLANET    species=0x09 seed=0x2455
         PLANET    species=0x10 seed=0x244a
         PLANET    species=0x10 seed=0x243f
         PLANET    species=0x10 seed=0x2434
         PLANET    species=0x10 seed=0x2429
         PLANET    species=0x0d seed=0x241e
-      STARSYSTEM    species=70 flaredate= -96 x=1280 y= 352 orbitmask=0x14 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 160 x=1280 y= 352 orbitmask=0x14 loggedmask=0
         PLANET    species=0x11 seed=0x247e
         PLANET    species=0x11 seed=0x2473
-      STARSYSTEM    species=65 flaredate=-340 x=1768 y= 872 orbitmask=0xe2 loggedmask=0
+      STARSYSTEM    species=65 flaredate= -84 x=1768 y= 872 orbitmask=0xe2 loggedmask=0
         PLANET    species=0x03 seed=0x24bd
         PLANET    species=0x07 seed=0x24b2
         PLANET    species=0x11 seed=0x24a7
         PLANET    species=0x0f seed=0x249c
-      STARSYSTEM    species=70 flaredate=-360 x=1808 y=1664 orbitmask=0x66 loggedmask=0
+      STARSYSTEM    species=70 flaredate=-104 x=1808 y=1664 orbitmask=0x66 loggedmask=0
         PLANET    species=0x06 seed=0x24fc
         PLANET    species=0x11 seed=0x24f1
         PLANET    species=0x10 seed=0x24e6
         PLANET    species=0x0d seed=0x24db
-      STARSYSTEM    species=70 flaredate=-284 x=1656 y=1736 orbitmask=0x00 loggedmask=0
+      STARSYSTEM    species=70 flaredate= -28 x=1656 y=1736 orbitmask=0x00 loggedmask=0
       STARSYSTEM    species=77 flaredate=  84 x=1432 y=1688 orbitmask=0x4d loggedmask=0
         PLANET    species=0x0a seed=0x254e
         PLANET    species=0x11 seed=0x2543
@@ -2469,7 +2469,7 @@ IROOT
       STARSYSTEM    species=70 flaredate=  52 x=1496 y=1544 orbitmask=0x02 loggedmask=0
         PLANET    species=0x07 seed=0x267e
       STARSYSTEM    species=65 flaredate=  56 x=1488 y=1544 orbitmask=0x00 loggedmask=0
-      STARSYSTEM    species=66 flaredate=-108 x=1304 y=1472 orbitmask=0x00 loggedmask=0
+      STARSYSTEM    species=66 flaredate= 148 x=1304 y=1472 orbitmask=0x00 loggedmask=0
       STARSYSTEM    species=71 flaredate=   4 x=1592 y=1448 orbitmask=0x5c loggedmask=0
         PLANET    species=0x05 seed=0x26e3
         PLANET    species=0x0b seed=0x26d8
@@ -2495,7 +2495,7 @@ IROOT
         PLANET    species=0x05 seed=0x27d4
         PLANET    species=0x0d seed=0x27c9
         PLANET    species=0x0d seed=0x27be
-      STARSYSTEM    species=71 flaredate= -36 x=1160 y=1648 orbitmask=0x88 loggedmask=0
+      STARSYSTEM    species=71 flaredate= 220 x=1160 y=1648 orbitmask=0x88 loggedmask=0
         PLANET    species=0x11 seed=0x280b
         PLANET    species=0x0f seed=0x2800
       STARSYSTEM    species=75 flaredate= 284 x=1032 y=1712 orbitmask=0x20 loggedmask=0
@@ -2518,15 +2518,15 @@ IROOT
         PLANET    species=0x11 seed=0x2904
         PLANET    species=0x06 seed=0x28f9
         PLANET    species=0x0e seed=0x28ee
-      STARSYSTEM    species=70 flaredate= -40 x=1168 y=1416 orbitmask=0x00 loggedmask=0
-      STARSYSTEM    species=71 flaredate= -28 x=1144 y=1400 orbitmask=0x98 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 216 x=1168 y=1416 orbitmask=0x00 loggedmask=0
+      STARSYSTEM    species=71 flaredate= 228 x=1144 y=1400 orbitmask=0x98 loggedmask=0
         PLANET    species=0x07 seed=0x294b
         PLANET    species=0x0f seed=0x2940
         PLANET    species=0x0e seed=0x2935
-      STARSYSTEM    species=71 flaredate= -52 x=1192 y=1384 orbitmask=0x0a loggedmask=0
+      STARSYSTEM    species=71 flaredate= 204 x=1192 y=1384 orbitmask=0x0a loggedmask=0
         PLANET    species=0x06 seed=0x2974
         PLANET    species=0x06 seed=0x2969
-      STARSYSTEM    species=71 flaredate= -60 x=1208 y=1384 orbitmask=0x7b loggedmask=0
+      STARSYSTEM    species=71 flaredate= 196 x=1208 y=1384 orbitmask=0x7b loggedmask=0
         PLANET    species=0x05 seed=0x29c9
         PLANET    species=0x05 seed=0x29be
         PLANET    species=0x0a seed=0x29b3
@@ -2536,7 +2536,7 @@ IROOT
         PLANET    species=0x0d seed=0x2992
         ENCOUNTER
         ENCOUNTER
-      STARSYSTEM    species=77 flaredate= -36 x=1160 y=1344 orbitmask=0x04 loggedmask=0
+      STARSYSTEM    species=77 flaredate= 220 x=1160 y=1344 orbitmask=0x04 loggedmask=0
         PLANET    species=0x0f seed=0x29e7
       STARSYSTEM    species=75 flaredate= 256 x=1088 y=1336 orbitmask=0xac loggedmask=0
         PLANET    species=0x11 seed=0x2a26
@@ -2554,7 +2554,7 @@ IROOT
         PLANET    species=0x0f seed=0x2a6d
       STARSYSTEM    species=66 flaredate= 256 x=1088 y=1264 orbitmask=0x10 loggedmask=0
         PLANET    species=0x07 seed=0x2ab7
-      STARSYSTEM    species=71 flaredate=  -4 x=1096 y=1248 orbitmask=0xae loggedmask=0
+      STARSYSTEM    species=71 flaredate= 252 x=1096 y=1248 orbitmask=0xae loggedmask=0
         PLANET    species=0x07 seed=0x2b01
         PLANET    species=0x05 seed=0x2af6
         PLANET    species=0x0c seed=0x2aeb
@@ -2563,20 +2563,20 @@ IROOT
         ENCOUNTER
         ENCOUNTER
         ENCOUNTER
-      STARSYSTEM    species=75 flaredate=  -4 x=1096 y=1224 orbitmask=0x68 loggedmask=0
+      STARSYSTEM    species=75 flaredate= 252 x=1096 y=1224 orbitmask=0x68 loggedmask=0
         PLANET    species=0x0d seed=0x2b35
         PLANET    species=0x10 seed=0x2b2a
         PLANET    species=0x0d seed=0x2b1f
-      STARSYSTEM    species=70 flaredate=-120 x=1328 y=1272 orbitmask=0x12 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 136 x=1328 y=1272 orbitmask=0x12 loggedmask=0
         PLANET    species=0x07 seed=0x2b5e
         PLANET    species=0x0b seed=0x2b53
-      STARSYSTEM    species=77 flaredate=-120 x=1328 y=1264 orbitmask=0x00 loggedmask=0
-      STARSYSTEM    species=75 flaredate=-104 x=1296 y=1248 orbitmask=0x2b loggedmask=0
+      STARSYSTEM    species=77 flaredate= 136 x=1328 y=1264 orbitmask=0x00 loggedmask=0
+      STARSYSTEM    species=75 flaredate= 152 x=1296 y=1248 orbitmask=0x2b loggedmask=0
         PLANET    species=0x06 seed=0x2bb0
         PLANET    species=0x07 seed=0x2ba5
         PLANET    species=0x11 seed=0x2b9a
         PLANET    species=0x0e seed=0x2b8f
-      STARSYSTEM    species=71 flaredate=-128 x=1344 y=1184 orbitmask=0x1a loggedmask=0
+      STARSYSTEM    species=71 flaredate= 128 x=1344 y=1184 orbitmask=0x1a loggedmask=0
         PLANET    species=0x05 seed=0x2be4
         PLANET    species=0x08 seed=0x2bd9
         PLANET    species=0x0f seed=0x2bce
@@ -2592,10 +2592,10 @@ IROOT
         ENCOUNTER
         ENCOUNTER
         ENCOUNTER
-      STARSYSTEM    species=75 flaredate= -56 x=1200 y=1104 orbitmask=0x14 loggedmask=0
+      STARSYSTEM    species=75 flaredate= 200 x=1200 y=1104 orbitmask=0x14 loggedmask=0
         PLANET    species=0x08 seed=0x2c86
         PLANET    species=0x10 seed=0x2c7b
-      STARSYSTEM    species=71 flaredate= -96 x=1280 y= 384 orbitmask=0xed loggedmask=0
+      STARSYSTEM    species=71 flaredate= 160 x=1280 y= 384 orbitmask=0xed loggedmask=0
         PLANET    species=0x05 seed=0x2cdb
         PLANET    species=0x0a seed=0x2cd0
         PLANET    species=0x0c seed=0x2cc5
@@ -2603,7 +2603,7 @@ IROOT
         PLANET    species=0x0d seed=0x2caf
         PLANET    species=0x0d seed=0x2ca4
         ENCOUNTER
-      STARSYSTEM    species=77 flaredate= -32 x=1152 y=1048 orbitmask=0x00 loggedmask=0
+      STARSYSTEM    species=77 flaredate= 224 x=1152 y=1048 orbitmask=0x00 loggedmask=0
       STARSYSTEM    species=70 flaredate= 344 x= 912 y=1104 orbitmask=0x4d loggedmask=0
         PLANET    species=0x02 seed=0x2d2d
         PLANET    species=0x05 seed=0x2d22
@@ -2623,9 +2623,9 @@ IROOT
       STARSYSTEM    species=71 flaredate= 284 x=1032 y= 984 orbitmask=0x12 loggedmask=0
         PLANET    species=0x07 seed=0x2d8a
         PLANET    species=0x11 seed=0x2d7f
-      STARSYSTEM    species=70 flaredate=-120 x=1328 y= 968 orbitmask=0x10 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 136 x=1328 y= 968 orbitmask=0x10 loggedmask=0
         PLANET    species=0x08 seed=0x2da8
-      STARSYSTEM    species=71 flaredate=-108 x=1304 y= 952 orbitmask=0xfe loggedmask=0
+      STARSYSTEM    species=71 flaredate= 148 x=1304 y= 952 orbitmask=0xfe loggedmask=0
         PLANET    species=0x05 seed=0x2e08
         PLANET    species=0x11 seed=0x2dfd
         PLANET    species=0x30 seed=0x2df2
@@ -2638,7 +2638,7 @@ IROOT
       STARSYSTEM    species=71 flaredate= 108 x=1384 y= 944 orbitmask=0x06 loggedmask=0
         PLANET    species=0x11 seed=0x2e31
         PLANET    species=0x11 seed=0x2e26
-      STARSYSTEM    species=65 flaredate= -60 x=1208 y= 952 orbitmask=0x57 loggedmask=0
+      STARSYSTEM    species=65 flaredate= 196 x=1208 y= 952 orbitmask=0x57 loggedmask=0
         PLANET    species=0x02 seed=0x2e7b
         PLANET    species=0x02 seed=0x2e70
         PLANET    species=0x07 seed=0x2e65
@@ -2656,12 +2656,12 @@ IROOT
         PLANET    species=0x08 seed=0x2f09
         PLANET    species=0x06 seed=0x2efe
         PLANET    species=0x0a seed=0x2ef3
-      STARSYSTEM    species=77 flaredate= -84 x=1256 y= 784 orbitmask=0x2d loggedmask=0
+      STARSYSTEM    species=77 flaredate= 172 x=1256 y= 784 orbitmask=0x2d loggedmask=0
         PLANET    species=0x05 seed=0x2f5e
         PLANET    species=0x11 seed=0x2f53
         PLANET    species=0x0f seed=0x2f48
         PLANET    species=0x10 seed=0x2f3d
-      STARSYSTEM    species=75 flaredate= -88 x=1264 y= 760 orbitmask=0xbf loggedmask=0
+      STARSYSTEM    species=75 flaredate= 168 x=1264 y= 760 orbitmask=0xbf loggedmask=0
         PLANET    species=0x05 seed=0x2fbe
         PLANET    species=0x05 seed=0x2fb3
         PLANET    species=0x0c seed=0x2fa8
@@ -2669,23 +2669,23 @@ IROOT
         PLANET    species=0x10 seed=0x2f92
         PLANET    species=0x0e seed=0x2f87
         PLANET    species=0x0e seed=0x2f7c
-      STARSYSTEM    species=66 flaredate= -80 x=1248 y= 752 orbitmask=0x42 loggedmask=0
+      STARSYSTEM    species=66 flaredate= 176 x=1248 y= 752 orbitmask=0x42 loggedmask=0
         PLANET    species=0x01 seed=0x2fe7
         PLANET    species=0x07 seed=0x2fdc
-      STARSYSTEM    species=75 flaredate= -84 x=1256 y= 728 orbitmask=0x10 loggedmask=0
+      STARSYSTEM    species=75 flaredate= 172 x=1256 y= 728 orbitmask=0x10 loggedmask=0
         PLANET    species=0x10 seed=0x3013
-      STARSYSTEM    species=70 flaredate= -28 x=1144 y= 656 orbitmask=0x1e loggedmask=0
+      STARSYSTEM    species=70 flaredate= 228 x=1144 y= 656 orbitmask=0x1e loggedmask=0
         PLANET    species=0x07 seed=0x3052
         PLANET    species=0x07 seed=0x3047
         PLANET    species=0x09 seed=0x303c
         PLANET    species=0x07 seed=0x3031
-      STARSYSTEM    species=70 flaredate= -36 x=1160 y= 648 orbitmask=0xcb loggedmask=0
+      STARSYSTEM    species=70 flaredate= 220 x=1160 y= 648 orbitmask=0xcb loggedmask=0
         PLANET    species=0x01 seed=0x309c
         PLANET    species=0x06 seed=0x3091
         PLANET    species=0x11 seed=0x3086
         PLANET    species=0x11 seed=0x307b
         PLANET    species=0x0f seed=0x3070
-      STARSYSTEM    species=66 flaredate= -32 x=1152 y= 640 orbitmask=0x42 loggedmask=0
+      STARSYSTEM    species=66 flaredate= 224 x=1152 y= 640 orbitmask=0x42 loggedmask=0
         PLANET    species=0x03 seed=0x30c5
         PLANET    species=0x11 seed=0x30ba
       STARSYSTEM    species=71 flaredate= 344 x= 912 y= 736 orbitmask=0x00 loggedmask=0
@@ -2704,12 +2704,12 @@ IROOT
         PLANET    species=0x11 seed=0x3135
         PLANET    species=0x0e seed=0x312a
         ENCOUNTER
-      STARSYSTEM    species=70 flaredate= 172 x= 744 y=1656 orbitmask=0x5a loggedmask=0
+      STARSYSTEM    species=70 flaredate= 428 x= 744 y=1656 orbitmask=0x5a loggedmask=0
         PLANET    species=0x06 seed=0x31b6
         PLANET    species=0x11 seed=0x31ab
         PLANET    species=0x11 seed=0x31a0
         PLANET    species=0x0d seed=0x3195
-      STARSYSTEM    species=71 flaredate= 196 x= 696 y=1632 orbitmask=0x0c loggedmask=0
+      STARSYSTEM    species=71 flaredate= 452 x= 696 y=1632 orbitmask=0x0c loggedmask=0
         PLANET    species=0x0c seed=0x31df
         PLANET    species=0x0c seed=0x31d4
       STARSYSTEM    species=75 flaredate= 520 x= 560 y=1664 orbitmask=0x77 loggedmask=0
@@ -2741,7 +2741,7 @@ IROOT
         PLANET    species=0x05 seed=0x332d
         PLANET    species=0x0f seed=0x3322
         PLANET    species=0x0d seed=0x3317
-      STARSYSTEM    species=75 flaredate= 476 x= 136 y=1704 orbitmask=0xee loggedmask=0
+      STARSYSTEM    species=75 flaredate= 732 x= 136 y=1704 orbitmask=0xee loggedmask=0
         PLANET    species=0x09 seed=0x338d
         PLANET    species=0x3c seed=0x3382
         PLANET    species=0x0c seed=0x3377
@@ -2750,16 +2750,16 @@ IROOT
         PLANET    species=0x0d seed=0x3356
         ENCOUNTER
         ENCOUNTER
-      STARSYSTEM    species=77 flaredate= 484 x= 120 y=1712 orbitmask=0x10 loggedmask=0
+      STARSYSTEM    species=77 flaredate= 740 x= 120 y=1712 orbitmask=0x10 loggedmask=0
         PLANET    species=0x0d seed=0x33ab
       STARSYSTEM    species=70 flaredate= 792 x=  16 y=1648 orbitmask=0x04 loggedmask=0
         PLANET    species=0x11 seed=0x33c9
-      STARSYSTEM    species=77 flaredate= 492 x= 104 y=1576 orbitmask=0x5a loggedmask=0
+      STARSYSTEM    species=77 flaredate= 748 x= 104 y=1576 orbitmask=0x5a loggedmask=0
         PLANET    species=0x0a seed=0x340b
         PLANET    species=0x10 seed=0x3400
         PLANET    species=0x0e seed=0x33f2
         PLANET    species=0x10 seed=0x33e7
-      STARSYSTEM    species=79 flaredate= 132 x= 824 y=1480 orbitmask=0x61 loggedmask=0
+      STARSYSTEM    species=79 flaredate= 388 x= 824 y=1480 orbitmask=0x61 loggedmask=0
         PLANET    species=0x02 seed=0x343f
         PLANET    species=0x11 seed=0x3434
         PLANET    species=0x0b seed=0x3429
@@ -2767,7 +2767,7 @@ IROOT
         PLANET    species=0x08 seed=0x3473
         PLANET    species=0x11 seed=0x3468
         PLANET    species=0x0e seed=0x345d
-      STARSYSTEM    species=71 flaredate= 128 x= 832 y=1352 orbitmask=0x00 loggedmask=0
+      STARSYSTEM    species=71 flaredate= 384 x= 832 y=1352 orbitmask=0x00 loggedmask=0
       STARSYSTEM    species=70 flaredate= 380 x= 840 y=1320 orbitmask=0x7b loggedmask=0
         PLANET    species=0x02 seed=0x34db
         PLANET    species=0x07 seed=0x34d0
@@ -2778,19 +2778,19 @@ IROOT
         ENCOUNTER
         ENCOUNTER
         ENCOUNTER
-      STARSYSTEM    species=77 flaredate= 204 x= 680 y=1344 orbitmask=0x2a loggedmask=0
+      STARSYSTEM    species=77 flaredate= 460 x= 680 y=1344 orbitmask=0x2a loggedmask=0
         PLANET    species=0x06 seed=0x350f
         PLANET    species=0x10 seed=0x3504
         PLANET    species=0x10 seed=0x34f9
-      STARSYSTEM    species=70 flaredate= 212 x= 664 y=1352 orbitmask=0x60 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 468 x= 664 y=1352 orbitmask=0x60 loggedmask=0
         PLANET    species=0x0f seed=0x3538
         PLANET    species=0x0d seed=0x352d
       STARSYSTEM    species=71 flaredate= 524 x= 552 y=1304 orbitmask=0x14 loggedmask=0
         PLANET    species=0x07 seed=0x3561
         PLANET    species=0x0e seed=0x3556
-      STARSYSTEM    species=70 flaredate= 404 x= 280 y=1384 orbitmask=0x10 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 660 x= 280 y=1384 orbitmask=0x10 loggedmask=0
         PLANET    species=0x0b seed=0x357f
-      STARSYSTEM    species=77 flaredate= 416 x= 256 y=1376 orbitmask=0x3f loggedmask=0
+      STARSYSTEM    species=77 flaredate= 672 x= 256 y=1376 orbitmask=0x3f loggedmask=0
         PLANET    species=0x0a seed=0x35d4
         PLANET    species=0x0a seed=0x35c9
         PLANET    species=0x11 seed=0x35be
@@ -2798,32 +2798,32 @@ IROOT
         PLANET    species=0x10 seed=0x35a8
         PLANET    species=0x0f seed=0x359d
         ENCOUNTER
-      STARSYSTEM    species=77 flaredate= 436 x= 216 y=1376 orbitmask=0x01 loggedmask=0
+      STARSYSTEM    species=77 flaredate= 692 x= 216 y=1376 orbitmask=0x01 loggedmask=0
         PLANET    species=0x06 seed=0x35f2
-      STARSYSTEM    species=70 flaredate= 440 x= 208 y=1384 orbitmask=0x5a loggedmask=0
+      STARSYSTEM    species=70 flaredate= 696 x= 208 y=1384 orbitmask=0x5a loggedmask=0
         PLANET    species=0x07 seed=0x3631
         PLANET    species=0x08 seed=0x3626
         PLANET    species=0x08 seed=0x361b
         PLANET    species=0x0f seed=0x3610
-      STARSYSTEM    species=75 flaredate= 140 x= 808 y=1248 orbitmask=0x00 loggedmask=0
-      STARSYSTEM    species=71 flaredate= 180 x= 728 y=1112 orbitmask=0x50 loggedmask=0
+      STARSYSTEM    species=75 flaredate= 396 x= 808 y=1248 orbitmask=0x00 loggedmask=0
+      STARSYSTEM    species=71 flaredate= 436 x= 728 y=1112 orbitmask=0x50 loggedmask=0
         PLANET    species=0x10 seed=0x366d
         PLANET    species=0x0e seed=0x3662
-      STARSYSTEM    species=70 flaredate= 480 x= 128 y=1304 orbitmask=0x3c loggedmask=0
+      STARSYSTEM    species=70 flaredate= 736 x= 128 y=1304 orbitmask=0x3c loggedmask=0
         PLANET    species=0x05 seed=0x36ac
         PLANET    species=0x05 seed=0x36a1
         PLANET    species=0x09 seed=0x3696
         PLANET    species=0x11 seed=0x368b
-      STARSYSTEM    species=71 flaredate= 460 x= 168 y=1240 orbitmask=0x86 loggedmask=0
+      STARSYSTEM    species=71 flaredate= 716 x= 168 y=1240 orbitmask=0x86 loggedmask=0
         PLANET    species=0x06 seed=0x36e0
         PLANET    species=0x11 seed=0x36d5
         PLANET    species=0x0e seed=0x36ca
-      STARSYSTEM    species=71 flaredate= 452 x= 184 y=1216 orbitmask=0x48 loggedmask=0
+      STARSYSTEM    species=71 flaredate= 708 x= 184 y=1216 orbitmask=0x48 loggedmask=0
         PLANET    species=0x0a seed=0x3709
         PLANET    species=0x0e seed=0x36fe
-      STARSYSTEM    species=71 flaredate= 420 x= 248 y=1216 orbitmask=0x00 loggedmask=0
+      STARSYSTEM    species=71 flaredate= 676 x= 248 y=1216 orbitmask=0x00 loggedmask=0
         ENCOUNTER
-      STARSYSTEM    species=65 flaredate= 476 x= 136 y=1200 orbitmask=0x7c loggedmask=0
+      STARSYSTEM    species=65 flaredate= 732 x= 136 y=1200 orbitmask=0x7c loggedmask=0
         PLANET    species=0x11 seed=0x3766
         PLANET    species=0x11 seed=0x375b
         PLANET    species=0x11 seed=0x3750
@@ -2851,29 +2851,29 @@ IROOT
         PLANET    species=0x11 seed=0x385a
         PLANET    species=0x11 seed=0x384f
         PLANET    species=0x0e seed=0x3844
-      STARSYSTEM    species=66 flaredate= 240 x= 608 y=1064 orbitmask=0x44 loggedmask=0
+      STARSYSTEM    species=66 flaredate= 496 x= 608 y=1064 orbitmask=0x44 loggedmask=0
         PLANET    species=0x03 seed=0x388e
         PLANET    species=0x0b seed=0x3883
-      STARSYSTEM    species=66 flaredate= 240 x= 608 y=1048 orbitmask=0x16 loggedmask=0
+      STARSYSTEM    species=66 flaredate= 496 x= 608 y=1048 orbitmask=0x16 loggedmask=0
         PLANET    species=0x01 seed=0x38c2
         PLANET    species=0x01 seed=0x38b7
         PLANET    species=0x08 seed=0x38ac
-      STARSYSTEM    species=70 flaredate= 128 x= 832 y=1000 orbitmask=0x00 loggedmask=0
-      STARSYSTEM    species=70 flaredate= 168 x= 752 y= 944 orbitmask=0xdc loggedmask=0
+      STARSYSTEM    species=70 flaredate= 384 x= 832 y=1000 orbitmask=0x00 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 424 x= 752 y= 944 orbitmask=0xdc loggedmask=0
         PLANET    species=0x06 seed=0x391f
         PLANET    species=0x06 seed=0x3914
         PLANET    species=0x08 seed=0x3909
         PLANET    species=0x10 seed=0x38fe
         PLANET    species=0x0e seed=0x38f3
         ENCOUNTER
-      STARSYSTEM    species=65 flaredate= 180 x= 728 y= 936 orbitmask=0x1c loggedmask=0
+      STARSYSTEM    species=65 flaredate= 436 x= 728 y= 936 orbitmask=0x1c loggedmask=0
         PLANET    species=0x06 seed=0x3953
         PLANET    species=0x11 seed=0x3948
         PLANET    species=0x0c seed=0x393d
-      STARSYSTEM    species=77 flaredate= 192 x= 704 y= 960 orbitmask=0x0a loggedmask=0
+      STARSYSTEM    species=77 flaredate= 448 x= 704 y= 960 orbitmask=0x0a loggedmask=0
         PLANET    species=0x05 seed=0x397c
         PLANET    species=0x11 seed=0x3971
-      STARSYSTEM    species=77 flaredate= 232 x= 624 y= 984 orbitmask=0x34 loggedmask=0
+      STARSYSTEM    species=77 flaredate= 488 x= 624 y= 984 orbitmask=0x34 loggedmask=0
         PLANET    species=0x32 seed=0x39b0
         PLANET    species=0x0f seed=0x39a5
         PLANET    species=0x0d seed=0x399a
@@ -2898,7 +2898,7 @@ IROOT
       STARSYSTEM    species=71 flaredate= 632 x= 336 y=1008 orbitmask=0x12 loggedmask=0
         PLANET    species=0x05 seed=0x3a9e
         PLANET    species=0x10 seed=0x3a93
-      STARSYSTEM    species=70 flaredate= 456 x= 176 y= 968 orbitmask=0x00 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 712 x= 176 y= 968 orbitmask=0x00 loggedmask=0
         ENCOUNTER
       STARSYSTEM    species=66 flaredate= 772 x=  56 y= 944 orbitmask=0xfe loggedmask=0
         PLANET    species=0x02 seed=0x3b11
@@ -2915,29 +2915,29 @@ IROOT
         PLANET    species=0x06 seed=0x3b45
         PLANET    species=0x06 seed=0x3b3a
         PLANET    species=0x05 seed=0x3b2f
-      STARSYSTEM    species=70 flaredate= 492 x= 104 y= 920 orbitmask=0x30 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 748 x= 104 y= 920 orbitmask=0x30 loggedmask=0
         PLANET    species=0x11 seed=0x3b6e
         PLANET    species=0x11 seed=0x3b63
-      STARSYSTEM    species=70 flaredate= 480 x= 128 y= 896 orbitmask=0x28 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 736 x= 128 y= 896 orbitmask=0x28 loggedmask=0
         PLANET    species=0x08 seed=0x3b97
         PLANET    species=0x11 seed=0x3b8c
-      STARSYSTEM    species=70 flaredate= 476 x= 136 y= 864 orbitmask=0xcc loggedmask=0
+      STARSYSTEM    species=70 flaredate= 732 x= 136 y= 864 orbitmask=0xcc loggedmask=0
         PLANET    species=0x06 seed=0x3bd6
         PLANET    species=0x06 seed=0x3bcb
         PLANET    species=0x0d seed=0x3bc0
         PLANET    species=0x0d seed=0x3bb5
-      STARSYSTEM    species=66 flaredate= 500 x=  88 y= 896 orbitmask=0x3b loggedmask=0
+      STARSYSTEM    species=66 flaredate= 756 x=  88 y= 896 orbitmask=0x3b loggedmask=0
         PLANET    species=0x02 seed=0x3c21
         PLANET    species=0x02 seed=0x3c16
         PLANET    species=0x07 seed=0x3c0b
         PLANET    species=0x08 seed=0x3c00
         PLANET    species=0x0c seed=0x3bf4
-      STARSYSTEM    species=79 flaredate= 496 x=  96 y= 896 orbitmask=0xc2 loggedmask=0
+      STARSYSTEM    species=79 flaredate= 752 x=  96 y= 896 orbitmask=0xc2 loggedmask=0
         PLANET    species=0x03 seed=0x3c55
         PLANET    species=0x05 seed=0x3c4a
         PLANET    species=0x0b seed=0x3c3f
-      STARSYSTEM    species=75 flaredate= 496 x=  96 y= 872 orbitmask=0x00 loggedmask=0
-      STARSYSTEM    species=75 flaredate= 164 x= 760 y= 824 orbitmask=0x04 loggedmask=0
+      STARSYSTEM    species=75 flaredate= 752 x=  96 y= 872 orbitmask=0x00 loggedmask=0
+      STARSYSTEM    species=75 flaredate= 420 x= 760 y= 824 orbitmask=0x04 loggedmask=0
         PLANET    species=0x11 seed=0x3c86
       STARSYSTEM    species=70 flaredate= 528 x= 544 y= 832 orbitmask=0x00 loggedmask=0
       STARSYSTEM    species=70 flaredate= 520 x= 560 y= 816 orbitmask=0x3a loggedmask=0
@@ -2963,11 +2963,11 @@ IROOT
         PLANET    species=0x10 seed=0x3d69
       STARSYSTEM    species=75 flaredate= 636 x= 328 y= 824 orbitmask=0x10 loggedmask=0
         PLANET    species=0x10 seed=0x3da8
-      STARSYSTEM    species=79 flaredate= 452 x= 184 y= 784 orbitmask=0xc4 loggedmask=0
+      STARSYSTEM    species=79 flaredate= 708 x= 184 y= 784 orbitmask=0xc4 loggedmask=0
         PLANET    species=0x03 seed=0x3ddc
         PLANET    species=0x11 seed=0x3dd1
         PLANET    species=0x11 seed=0x3dc6
-      STARSYSTEM    species=77 flaredate= 448 x= 192 y= 760 orbitmask=0xff loggedmask=0
+      STARSYSTEM    species=77 flaredate= 704 x= 192 y= 760 orbitmask=0xff loggedmask=0
         PLANET    species=0x0a seed=0x3e47
         PLANET    species=0x0b seed=0x3e3c
         PLANET    species=0x0d seed=0x3e31
@@ -2977,37 +2977,37 @@ IROOT
         PLANET    species=0x10 seed=0x3e05
         PLANET    species=0x0e seed=0x3dfa
         ENCOUNTER
-      STARSYSTEM    species=77 flaredate= 504 x=  80 y= 704 orbitmask=0x05 loggedmask=0
+      STARSYSTEM    species=77 flaredate= 760 x=  80 y= 704 orbitmask=0x05 loggedmask=0
         PLANET    species=0x07 seed=0x3e70
         PLANET    species=0x07 seed=0x3e65
-      STARSYSTEM    species=77 flaredate= 156 x= 776 y= 736 orbitmask=0x00 loggedmask=0
-      STARSYSTEM    species=70 flaredate= 180 x= 728 y= 688 orbitmask=0x4f loggedmask=0
+      STARSYSTEM    species=77 flaredate= 412 x= 776 y= 736 orbitmask=0x00 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 436 x= 728 y= 688 orbitmask=0x4f loggedmask=0
         PLANET    species=0x02 seed=0x3ecd
         PLANET    species=0x05 seed=0x3ec2
         PLANET    species=0x06 seed=0x3eb7
         PLANET    species=0x06 seed=0x3eac
         PLANET    species=0x0d seed=0x3ea1
-      STARSYSTEM    species=75 flaredate= 192 x= 704 y= 688 orbitmask=0x54 loggedmask=0
+      STARSYSTEM    species=75 flaredate= 448 x= 704 y= 688 orbitmask=0x54 loggedmask=0
         PLANET    species=0x11 seed=0x3f01
         PLANET    species=0x10 seed=0x3ef6
         PLANET    species=0x0e seed=0x3eeb
-      STARSYSTEM    species=70 flaredate= 200 x= 688 y= 640 orbitmask=0x10 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 456 x= 688 y= 640 orbitmask=0x10 loggedmask=0
         PLANET    species=0x0a seed=0x3f1f
-      STARSYSTEM    species=71 flaredate= 192 x= 704 y= 624 orbitmask=0x1e loggedmask=0
+      STARSYSTEM    species=71 flaredate= 448 x= 704 y= 624 orbitmask=0x1e loggedmask=0
         PLANET    species=0x06 seed=0x3f5e
         PLANET    species=0x11 seed=0x3f53
         PLANET    species=0x11 seed=0x3f48
         PLANET    species=0x11 seed=0x3f3d
         ENCOUNTER
-      STARSYSTEM    species=71 flaredate= 196 x= 696 y= 616 orbitmask=0x30 loggedmask=0
+      STARSYSTEM    species=71 flaredate= 452 x= 696 y= 616 orbitmask=0x30 loggedmask=0
         PLANET    species=0x11 seed=0x3f87
         PLANET    species=0x10 seed=0x3f7c
-      STARSYSTEM    species=70 flaredate= 408 x= 272 y= 664 orbitmask=0xa4 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 664 x= 272 y= 664 orbitmask=0xa4 loggedmask=0
         PLANET    species=0x05 seed=0x3fbb
         PLANET    species=0x0e seed=0x3fb0
         PLANET    species=0x0d seed=0x3fa5
-      STARSYSTEM    species=65 flaredate= 428 x= 232 y= 624 orbitmask=0x00 loggedmask=0
-      STARSYSTEM    species=65 flaredate= 440 x= 208 y= 656 orbitmask=0x77 loggedmask=0
+      STARSYSTEM    species=65 flaredate= 684 x= 232 y= 624 orbitmask=0x00 loggedmask=0
+      STARSYSTEM    species=65 flaredate= 696 x= 208 y= 656 orbitmask=0x77 loggedmask=0
         PLANET    species=0x03 seed=0x402c
         PLANET    species=0x04 seed=0x4021
         PLANET    species=0x08 seed=0x4016
@@ -3015,37 +3015,37 @@ IROOT
         PLANET    species=0x0b seed=0x4000
         PLANET    species=0x11 seed=0x3fec
         ENCOUNTER
-      STARSYSTEM    species=77 flaredate= 128 x= 832 y= 568 orbitmask=0x4d loggedmask=0
+      STARSYSTEM    species=77 flaredate= 384 x= 832 y= 568 orbitmask=0x4d loggedmask=0
         PLANET    species=0x06 seed=0x406b
         PLANET    species=0x0d seed=0x4060
         PLANET    species=0x0f seed=0x4055
         PLANET    species=0x10 seed=0x404a
         ENCOUNTER
         ENCOUNTER
-      STARSYSTEM    species=75 flaredate= 184 x= 720 y= 552 orbitmask=0x22 loggedmask=0
+      STARSYSTEM    species=75 flaredate= 440 x= 720 y= 552 orbitmask=0x22 loggedmask=0
         PLANET    species=0x07 seed=0x4094
         PLANET    species=0x0d seed=0x4089
-      STARSYSTEM    species=70 flaredate= 212 x= 664 y= 536 orbitmask=0x6e loggedmask=0
+      STARSYSTEM    species=70 flaredate= 468 x= 664 y= 536 orbitmask=0x6e loggedmask=0
         PLANET    species=0x11 seed=0x40de
         PLANET    species=0x11 seed=0x40d3
         PLANET    species=0x05 seed=0x40c8
         PLANET    species=0x11 seed=0x40bd
         PLANET    species=0x0e seed=0x40b2
         ENCOUNTER
-      STARSYSTEM    species=77 flaredate= 236 x= 616 y= 432 orbitmask=0x04 loggedmask=0
+      STARSYSTEM    species=77 flaredate= 492 x= 616 y= 432 orbitmask=0x04 loggedmask=0
         PLANET    species=0x0f seed=0x40fc
-      STARSYSTEM    species=70 flaredate= 200 x= 688 y= 336 orbitmask=0x40 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 456 x= 688 y= 336 orbitmask=0x40 loggedmask=0
         PLANET    species=0x0e seed=0x411a
-      STARSYSTEM    species=70 flaredate= 196 x= 696 y= 320 orbitmask=0x5a loggedmask=0
+      STARSYSTEM    species=70 flaredate= 452 x= 696 y= 320 orbitmask=0x5a loggedmask=0
         PLANET    species=0x05 seed=0x4159
         PLANET    species=0x0b seed=0x414e
         PLANET    species=0x11 seed=0x4143
         PLANET    species=0x0d seed=0x4138
-      STARSYSTEM    species=70 flaredate= 192 x= 704 y= 304 orbitmask=0x92 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 448 x= 704 y= 304 orbitmask=0x92 loggedmask=0
         PLANET    species=0x05 seed=0x418d
         PLANET    species=0x11 seed=0x4182
         PLANET    species=0x0e seed=0x4177
-      STARSYSTEM    species=71 flaredate= 168 x= 752 y= 336 orbitmask=0x76 loggedmask=0
+      STARSYSTEM    species=71 flaredate= 424 x= 752 y= 336 orbitmask=0x76 loggedmask=0
         PLANET    species=0x06 seed=0x41d7
         PLANET    species=0x08 seed=0x41cc
         PLANET    species=0x34 seed=0x41c1
@@ -3054,38 +3054,38 @@ IROOT
         ENCOUNTER
         ENCOUNTER
         ENCOUNTER
-      STARSYSTEM    species=75 flaredate= 216 x= 656 y= 304 orbitmask=0x20 loggedmask=0
+      STARSYSTEM    species=75 flaredate= 472 x= 656 y= 304 orbitmask=0x20 loggedmask=0
         PLANET    species=0x0d seed=0x41f5
-      STARSYSTEM    species=66 flaredate= 168 x= 752 y= 128 orbitmask=0x00 loggedmask=0
-      STARSYSTEM    species=77 flaredate= 156 x= 776 y= 104 orbitmask=0x56 loggedmask=0
+      STARSYSTEM    species=66 flaredate= 424 x= 752 y= 128 orbitmask=0x00 loggedmask=0
+      STARSYSTEM    species=77 flaredate= 412 x= 776 y= 104 orbitmask=0x56 loggedmask=0
         PLANET    species=0x07 seed=0x4247
         PLANET    species=0x11 seed=0x423c
         PLANET    species=0x10 seed=0x4231
         PLANET    species=0x0f seed=0x4226
-      STARSYSTEM    species=70 flaredate= 168 x= 752 y=  56 orbitmask=0x22 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 424 x= 752 y=  56 orbitmask=0x22 loggedmask=0
         PLANET    species=0x08 seed=0x4270
         PLANET    species=0x0f seed=0x4265
-      STARSYSTEM    species=70 flaredate= 184 x= 720 y=  64 orbitmask=0x78 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 440 x= 720 y=  64 orbitmask=0x78 loggedmask=0
         PLANET    species=0x09 seed=0x42af
         PLANET    species=0x0a seed=0x42a4
         PLANET    species=0x10 seed=0x4299
         PLANET    species=0x10 seed=0x428e
-      STARSYSTEM    species=65 flaredate= 252 x= 584 y=  56 orbitmask=0x28 loggedmask=0
+      STARSYSTEM    species=65 flaredate= 508 x= 584 y=  56 orbitmask=0x28 loggedmask=0
         PLANET    species=0x11 seed=0x42d8
         PLANET    species=0x11 seed=0x42cd
       STARSYSTEM    species=77 flaredate= 536 x= 528 y= 248 orbitmask=0x16 loggedmask=0
         PLANET    species=0x06 seed=0x430c
         PLANET    species=0x0e seed=0x4301
         PLANET    species=0x0e seed=0x42f6
-      STARSYSTEM    species=77 flaredate= 404 x= 280 y= 528 orbitmask=0x00 loggedmask=0
-      STARSYSTEM    species=77 flaredate= 404 x= 280 y= 520 orbitmask=0x60 loggedmask=0
+      STARSYSTEM    species=77 flaredate= 660 x= 280 y= 528 orbitmask=0x00 loggedmask=0
+      STARSYSTEM    species=77 flaredate= 660 x= 280 y= 520 orbitmask=0x60 loggedmask=0
         PLANET    species=0x0f seed=0x4348
         PLANET    species=0x0f seed=0x433d
-      STARSYSTEM    species=75 flaredate= 400 x= 288 y= 520 orbitmask=0x13 loggedmask=0
+      STARSYSTEM    species=75 flaredate= 656 x= 288 y= 520 orbitmask=0x13 loggedmask=0
         PLANET    species=0x06 seed=0x437c
         PLANET    species=0x11 seed=0x4371
         PLANET    species=0x0e seed=0x4366
-      STARSYSTEM    species=70 flaredate= 416 x= 256 y= 504 orbitmask=0x21 loggedmask=0
+      STARSYSTEM    species=70 flaredate= 672 x= 256 y= 504 orbitmask=0x21 loggedmask=0
         PLANET    species=0x01 seed=0x43a5
         PLANET    species=0x11 seed=0x439a
       STARSYSTEM    species=70 flaredate= 780 x=  40 y= 528 orbitmask=0x36 loggedmask=0
@@ -3120,12 +3120,12 @@ IROOT
         PLANET    species=0x0a seed=0x4522
         PLANET    species=0x11 seed=0x4517
         PLANET    species=0x0f seed=0x450c
-      STARSYSTEM    species=77 flaredate= 504 x=  80 y= 168 orbitmask=0x42 loggedmask=0
+      STARSYSTEM    species=77 flaredate= 760 x=  80 y= 168 orbitmask=0x42 loggedmask=0
         PLANET    species=0x05 seed=0x454b
         PLANET    species=0x0e seed=0x4540
-      STARSYSTEM    species=71 flaredate= 420 x= 248 y= 216 orbitmask=0x02 loggedmask=0
+      STARSYSTEM    species=71 flaredate= 676 x= 248 y= 216 orbitmask=0x02 loggedmask=0
         PLANET    species=0x06 seed=0x4569
-      STARSYSTEM    species=77 flaredate= 392 x= 304 y= 208 orbitmask=0xcf loggedmask=0
+      STARSYSTEM    species=77 flaredate= 648 x= 304 y= 208 orbitmask=0xcf loggedmask=0
         PLANET    species=0x05 seed=0x45be
         PLANET    species=0x05 seed=0x45b3
         PLANET    species=0x0d seed=0x45a8
@@ -3152,13 +3152,13 @@ IROOT
       STARSYSTEM    species=70 flaredate= 572 x= 456 y=  96 orbitmask=0x42 loggedmask=0
         PLANET    species=0x07 seed=0x46ac
         PLANET    species=0x0e seed=0x46a1
-      STARSYSTEM    species=75 flaredate= 412 x= 264 y=  48 orbitmask=0x0e loggedmask=0
+      STARSYSTEM    species=75 flaredate= 668 x= 264 y=  48 orbitmask=0x0e loggedmask=0
         PLANET    species=0x09 seed=0x46e0
         PLANET    species=0x0c seed=0x46d5
         PLANET    species=0x0d seed=0x46ca
-      STARSYSTEM    species=77 flaredate= 420 x= 248 y=  40 orbitmask=0x02 loggedmask=0
+      STARSYSTEM    species=77 flaredate= 676 x= 248 y=  40 orbitmask=0x02 loggedmask=0
         PLANET    species=0x07 seed=0x46fe
-      STARSYSTEM    species=77 flaredate= 488 x= 112 y=  40 orbitmask=0xff loggedmask=0
+      STARSYSTEM    species=77 flaredate= 744 x= 112 y=  40 orbitmask=0xff loggedmask=0
         PLANET    species=0x05 seed=0x4769
         PLANET    species=0x0b seed=0x475e
         PLANET    species=0x11 seed=0x4753

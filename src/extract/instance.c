@@ -126,7 +126,7 @@ void IterSibling(FILE *fp, FILE *fph, int iter, int first)
         {
             fprintf(fp, "    species=%2i flaredate=%4i x=%4i y=%4i orbitmask=0x%02x loggedmask=%i",
                 starb[a+0xa],
-                ((signed char)starb[a+0xb] + ((signed char)starb[a+0xc]<<8)),
+                (short)(starb[a+0xb] | (starb[a+0xc]<<8)),
                 starb[a+0xd] + (starb[a+0xe]<<8),
                 starb[a+0xf] + (starb[a+0x10]<<8),
                 starb[a+0x11],
@@ -236,7 +236,7 @@ void ExtractStrings(const char* filenameh)
 
   unsigned int a = initaddress;
 
-  fprintf(fp, "typedef struct { int offset; char* string } STRINGENTRY;\n\n");
+  fprintf(fp, "typedef struct { int offset; char* string; } STRINGENTRY;\n\n");
   fprintf(fp, "STRINGENTRY strings[]=\n{\n");
 
   do
@@ -254,14 +254,14 @@ void ExtractStrings(const char* filenameh)
         fprintf(fp, "%c", starb[a+12+i]);
       }
     }
-    fprintf(fp, "\"}\n");
+    fprintf(fp, "\"},\n");
 
     a = next;
   } while (a != initaddress);
 
   fprintf(fp, "  { .offset=-1, .string=NULL}\n");
   fprintf(fp, "};\n");
-
+  fclose(fp);
 }
 
 void LoadSTARB()
