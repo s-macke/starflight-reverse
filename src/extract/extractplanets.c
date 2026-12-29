@@ -1,5 +1,8 @@
 #include<stdio.h>
+#include<stdlib.h>
 #include<string.h>
+#include<errno.h>
+#include<sys/stat.h>
 
 #include"../cpu/cpu.h"
 #include"../emul/call.h"
@@ -37,6 +40,23 @@ char* GetColorMap(int idx)
   //char* palette = &cmap[10][0];
 }
 
+// Ensure OUTDIR/maps exists before opening a planet map image for writing.
+FILE* OpenImage(const char *filename)
+{
+    if (mkdir(OUTDIR"/maps", 0777) != 0 && errno != EEXIST)
+    {
+        perror(OUTDIR"/maps");
+        exit(1);
+    }
+    FILE *fp = fopen(filename, "wb");
+    if (fp == NULL)
+    {
+        perror(filename);
+        exit(1);
+    }
+    return fp;
+}
+
 void StoreImage(int idx, int seg)
 {
     char filename[128];
@@ -47,7 +67,7 @@ void StoreImage(int idx, int seg)
 
     char* palette = GetColorMap(idx);
 
-    FILE *fp = fopen(filename, "wb");
+    FILE *fp = OpenImage(filename);
     fprintf(fp, "P3\n48 48\n255\n");
     for(int j=23; j>=0; j--)
     for(int i=0; i<48; i++)
@@ -78,7 +98,7 @@ void StoreImage2(int idx, char *data, int w, int h)
 
     char* palette = GetColorMap(idx);
 
-    FILE *fp = fopen(filename, "wb");
+    FILE *fp = OpenImage(filename);
     fprintf(fp, "P3\n%i %i\n255\n", w, h*2);
     for(int j=h-1; j>=0; j--)
     for(int i=0; i<w; i++)

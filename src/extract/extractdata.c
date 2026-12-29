@@ -6,9 +6,9 @@
 #include"../disasOV/global.h"
 #include"../../starflt1-out/data/instance.h"
 
-char* GetInstanceEntry(int offset)
+unsigned char* GetInstanceEntry(int offset)
 {
-  static char buf[512];
+  static unsigned char buf[512];
   FILE *file = fopen(FILESTARB, "rb");
   if (file == NULL)
   {
@@ -50,7 +50,7 @@ void ExtractStarsystems(FILE *fp)
 
     unsigned char *buf = GetInstanceEntry(instance[i].instanceoffset);
     int species = buf[0xa];
-    int flaredate = ((signed char)buf[0xb] + ((signed char)buf[0xc]<<8));
+    int flaredate = (short)(buf[0xb] | (buf[0xc]<<8));
     int x = (buf[0xd] | (buf[0xe]<<8))>>3;
     int y = (buf[0xf] | (buf[0x10]<<8))>>3;
     int orbitmask = buf[0x11];
@@ -80,7 +80,7 @@ void ExtractPlanets(FILE *fp)
 
     unsigned char *buf = GetInstanceEntry(instance[i].instanceoffset);
     int species = buf[0xa];
-    int flaredate = ((signed char)buf[0xb] + ((signed char)buf[0xc]<<8));
+    int flaredate = (short)(buf[0xb] | (buf[0xc]<<8));
     int x = (buf[0xd] | (buf[0xe]<<8))>>3;
     int y = (buf[0xf] | (buf[0x10]<<8))>>3;
     int orbitmask = buf[0x11];

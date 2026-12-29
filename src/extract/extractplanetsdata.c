@@ -22,6 +22,10 @@ void Continue()
     }
 }
 
+// Continue() returns while (EXPECT) waits for a key. (EXPECT) keeps one
+// temporary value on the stack there, so the results of a command start at
+// regsp+2 and must be dropped by the interpreter itself.
+
 void GetAtmosphere(int idx)
 {
   char str[1024];
@@ -42,10 +46,8 @@ void GetAtmosphere(int idx)
     Read16(regsp+4),
     Read16(regsp+2)
   );
-  Pop();
-  Pop();
-  Pop();
-  Pop();
+  FillKeyboardBufferString("2DROP 2DROP\n");
+  Continue();
 }
 
 void GetAtmosphericActivity()
@@ -62,8 +64,8 @@ void GetAtmosphericActivity()
     Continue();
     histogramsky[Read16(regsp+2)]++;
     histogramstorm[Read16(regsp+4)]++;
-    Pop();
-    Pop();
+    FillKeyboardBufferString("2DROP\n");
+    Continue();
   }
   for(int i=0; i<13; i++)
   {
